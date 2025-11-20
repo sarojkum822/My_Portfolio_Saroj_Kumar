@@ -33,7 +33,7 @@ const ScrollToTop = () => {
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0 }}
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 p-4 bg-white hover:bg-gray-800 dark:hover:bg-gray-100 text-gray-950 rounded-full shadow-lg hover:shadow-white/30 transition-all duration-300 z-50"
+          className="fixed bottom-28 right-8 p-4 bg-white hover:bg-gray-800 dark:hover:bg-gray-100 text-gray-950 rounded-full shadow-lg hover:shadow-white/30 transition-all duration-300 z-40"
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
         >

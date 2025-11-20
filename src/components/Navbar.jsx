@@ -23,7 +23,7 @@ const Navbar = () => {
     { name: 'Experience', href: '#experience' },
     { name: 'Projects', href: '#projects' },
     { name: 'Hire Me', href: '#hire' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Contact', href: 'mailto:sarojkum822@gmail.com' },
   ]
 
   return (

@@ -1,14 +1,18 @@
+import { useMemo } from 'react'
 import { motion } from 'framer-motion'
 import { FaGithub, FaLinkedin, FaCode, FaEnvelope, FaPhone } from 'react-icons/fa'
 import { HiDownload } from 'react-icons/hi'
 import { DeveloperIllustration } from './Illustrations'
 
 const Hero = () => {
-  const socialLinks = [
-    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/saroj-kumar-profile-linkdin/', label: 'LinkedIn' },
-    { icon: FaGithub, href: 'https://github.com/sarojkum822', label: 'GitHub' },
-    { icon: FaCode, href: 'https://leetcode.com/u/sarojkum822/', label: 'LeetCode' },
-  ]
+  const socialLinks = useMemo(
+    () => [
+      { icon: FaLinkedin, href: 'https://www.linkedin.com/in/saroj-kumar-profile-linkdin/', label: 'LinkedIn' },
+      { icon: FaGithub, href: 'https://github.com/sarojkum822', label: 'GitHub' },
+      { icon: FaCode, href: 'https://leetcode.com/u/sarojkum822/', label: 'LeetCode' },
+    ],
+    [],
+  )
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">

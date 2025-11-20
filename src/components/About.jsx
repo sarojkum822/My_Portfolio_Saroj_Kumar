@@ -39,7 +39,7 @@ const About = () => {
           <div className="w-24 h-1 bg-gradient-to-r from-gray-600 to-gray-800 dark:from-gray-400 dark:to-white mx-auto"></div>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6 items-start">
+        <div className="flex flex-col gap-6">
           {/* Summary */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
